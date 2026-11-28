@@ -252,6 +252,7 @@
     <link rel="stylesheet" href="/assets/css/froben.css?v=20261126-froben-bellum">
     <link rel="stylesheet" href="/assets/css/deh-parallels.css?v=20261127-inline-deh-parallels">
     
+    <link rel="stylesheet" href="/assets/css/bellum-facsimiles.css?v=20261128-florence662">
     <!-- Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet">
     <!-- Google Fonts -->
@@ -362,6 +363,10 @@
               <input class="form-check-input" type="checkbox" id="greek-pane-select" value="greek" checked>
               <label class="form-check-label" for="greek-pane-select">Greek</label>
             </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="facsimiles-pane-select" aria-controls="antiquities-facsimiles">
+              <label class="form-check-label" for="facsimiles-pane-select">Manuscript facsimiles</label>
+            </div>
           </div>
         </div>
 
@@ -450,6 +455,7 @@
           <svg aria-hidden="true" viewbox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg>
         </button>
       </div>
+    <div class="bellum-reader-panes">
     <div id="pane-container"
          data-work="AJ"
          data-alignment-url="/assets/data/deh-josephus-concordance.json"
@@ -482,6 +488,17 @@
   </div>
 </div>
 
+    </div>
+      <aside id="antiquities-facsimiles" class="bellum-facsimiles" hidden aria-labelledby="antiquities-facsimiles-heading"
+             data-work="antiquities" data-catalogue-url="/assets/data/antiquities-facsimiles.v2.json?v=20261128-florence662"
+             data-manuscripts-url="/manuscripts/">
+        <h2 id="antiquities-facsimiles-heading">Manuscript facsimiles</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="antiquities-facsimiles-reference" class="facsimiles-reference" hidden></p>
+          <p id="antiquities-facsimiles-status" class="facsimiles-status" hidden></p>
+          <ul id="antiquities-facsimiles-witnesses" class="facsimile-witnesses"></ul>
+        </div>
+      </aside>
     </div>
       <div class="reader-edge reader-edge-next">
         <button id="reader-next" class="reader-step" type="button" aria-label="Next passage" aria-controls="pane-container" disabled>
@@ -537,6 +554,7 @@
 <script src="/assets/js/annotationEditorialEnglish.js?v=1793494133"></script>
 <script src="/assets/js/annotationEditorialUpdates.js?v=1793494133"></script>
 <script src="/assets/js/manuscriptAnnotations.js?v=1793494133"></script>
+<script src="/assets/js/bellumFacsimiles.js?v=20261128-florence662"></script>
 <script src="/assets/js/renderTei.js?v=20261127-inline-deh-parallels"></script>
 
 
