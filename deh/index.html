@@ -255,6 +255,7 @@
     <link rel="stylesheet" href="/assets/css/lauro.css">
     <link rel="stylesheet" href="/assets/css/deh-commentary.css">
     <link rel="stylesheet" href="/assets/css/ussani-lines.css?v=20261122-full">
+    <link rel="stylesheet" href="/assets/css/deh-pollard.css?v=20261201-pollard-v1">
     
     <!-- Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet">
@@ -429,6 +430,12 @@
               <select id="ussani-page-selector" aria-label="Ussani page number" aria-describedby="ussani-page-status" hidden></select>
             </div>
             <span id="ussani-page-status" role="status"></span>
+            <div class="form-check form-check-inline pollard-option" hidden>
+              <input class="form-check-input" type="radio" name="level-options" id="pollard-level" value="pollard-level">
+              <label class="form-check-label" for="pollard-level">Pollard section</label>
+              <select id="pollard-selector" aria-label="Pollard section number" aria-describedby="pollard-status" hidden></select>
+            </div>
+            <span id="pollard-status" role="status"></span>
 
             
 
@@ -460,6 +467,7 @@
       </form>
       <p id="reader-citation-status" role="status"></p>
     </dialog>
+    <div id="pollard-header" hidden></div>
     <section id="deh-parallels" hidden aria-labelledby="parallel-title" data-alignment-url="/assets/data/deh-josephus-concordance.json" data-xml-base="/assets/xml/" data-aj-alignment-url="/assets/data/deh-aj-display.v1.json" data-aj-alignment-sha="5e491b8f871737d74f36626d7ef8416c7b1a8383f5e8083b6857b91c49e58da2" data-antiquities-url="/antiquities/" data-bellum-url="/bellum-judaicum/">
   <div class="parallel-toolbar">
     <h2 id="parallel-title">DEH ↔ Josephus parallels</h2>
@@ -604,8 +612,8 @@
 <script src="/assets/js/CETEI.js"></script>
 
 <script type="module" src="/assets/js/dehParallels.js?v=20261128-froben-parallels"></script>
-<script type="module" src="/assets/js/milletReader.js?v=20261117-millet-aligned"></script>
-<script type="module" src="/assets/js/lauroReader.js"></script>
+<script type="module" src="/assets/js/milletReader.js?v=20261201-pollard-v2"></script>
+<script type="module" src="/assets/js/lauroReader.js?v=20261201-pollard-v2"></script>
 <script type="module" src="/assets/js/dehCommentary.js"></script>
 <script type="module" src="/assets/js/ussaniLines.js?v=20261122-full"></script>
 <script src="/assets/js/dehManuscriptAnnotations.js?v=1793494133"></script>
@@ -613,7 +621,7 @@
 <script src="/assets/js/annotationEditorialEnglish.js?v=1793494133"></script>
 <script src="/assets/js/annotationEditorialUpdates.js?v=1793494133"></script>
 <script src="/assets/js/manuscriptAnnotations.js?v=1793494133"></script>
-<script src="/assets/js/renderTei.js?v=20261122-ussani-compact"></script>
+<script src="/assets/js/renderTei.js?v=20261201-pollard-v2"></script>
 
 
 
