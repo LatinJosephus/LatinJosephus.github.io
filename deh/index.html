@@ -256,6 +256,8 @@
     <link rel="stylesheet" href="/assets/css/deh-commentary.css">
     <link rel="stylesheet" href="/assets/css/ussani-lines.css?v=20261122-full">
     <link rel="stylesheet" href="/assets/css/deh-pollard.css?v=20261201-pollard-v1">
+    <link rel="stylesheet" href="/assets/css/bellum-facsimiles.css?v=20261128-florence662">
+    <link rel="stylesheet" href="/assets/css/deh-facsimiles.css?v=20261201-nal1490">
     
     <!-- Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet">
@@ -376,6 +378,10 @@
               <input class="form-check-input" type="checkbox" id="greek-pane-select" value="greek" checked>
               <label class="form-check-label" for="greek-pane-select">Greek</label>
             </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="facsimiles-pane-select" aria-controls="deh-facsimiles">
+                <label class="form-check-label" for="facsimiles-pane-select">Manuscript facsimiles</label>
+              </div>
           </div>
         </div>
 
@@ -522,6 +528,7 @@
           <svg aria-hidden="true" viewbox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg>
         </button>
       </div>
+    <div class="bellum-reader-panes">
     <div id="pane-container">
       <div id="latin" class="pane">
         <h3>Latin</h3>
@@ -558,6 +565,17 @@
   </div>
 </div>
 
+    </div>
+      <aside id="deh-facsimiles" class="bellum-facsimiles" hidden aria-labelledby="deh-facsimiles-heading"
+             data-work="deh" data-catalogue-url="/assets/data/deh-facsimiles.v2.json?v=20261201-nal1490"
+             data-manuscripts-url="/manuscripts/">
+        <h2 id="deh-facsimiles-heading">Manuscript facsimiles</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="deh-facsimiles-reference" class="facsimiles-reference" hidden></p>
+          <p id="deh-facsimiles-status" class="facsimiles-status" hidden></p>
+          <ul id="deh-facsimiles-witnesses" class="facsimile-witnesses"></ul>
+        </div>
+      </aside>
     </div>
       <div class="reader-edge reader-edge-next">
         <button id="reader-next" class="reader-step" type="button" aria-label="Next passage" aria-controls="pane-container" disabled>
@@ -621,6 +639,7 @@
 <script src="/assets/js/annotationEditorialEnglish.js?v=1793494133"></script>
 <script src="/assets/js/annotationEditorialUpdates.js?v=1793494133"></script>
 <script src="/assets/js/manuscriptAnnotations.js?v=1793494133"></script>
+<script src="/assets/js/dehFacsimiles.js?v=20261201-nal1490"></script>
 <script src="/assets/js/renderTei.js?v=20261201-pollard-v4"></script>
 
 
