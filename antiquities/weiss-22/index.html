@@ -1,7 +1,7 @@
 <!-- This layout is for pages that just have a bunch of text and no major interactive components. -->
 
 <!DOCTYPE html>
-<html>
+<html lang="en" data-site-base="">
 
   <head>
     
@@ -43,12 +43,23 @@
 <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: dark)" href="/assets/img/brand/bamberg/bamberg-micro-icon-dark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/brand/bamberg/bamberg-favicon-light-180.png">
 <link rel="stylesheet" href="/assets/css/main.css?v=20261102-reader-steps">
-<link rel="canonical" href="/antiquities/weiss-22/">
+<link rel="canonical" href="https://www.latinjosephus.org/antiquities/weiss-22/">
+<link rel="alternate" hreflang="en" href="https://www.latinjosephus.org/antiquities/weiss-22/">
+<link rel="alternate" hreflang="fr" href="https://www.latinjosephus.org/fr/antiquities/weiss-22/">
+<link rel="alternate" hreflang="x-default" href="https://www.latinjosephus.org/antiquities/weiss-22/">
+
+<link rel="stylesheet" href="/assets/css/site-locale.css">
+<script src="/assets/js/site-messages.js"></script>
+<script src="/assets/js/siteLocale.js"></script>
+
+
 
 
 <!-- Dark Mode -->
 <script src="/assets/js/theme.js"></script>
 <script src="/assets/js/dark_mode.js"></script>
+
+
 
 
   </head>
@@ -73,6 +84,66 @@
       </button>
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
           
           
           
@@ -152,12 +223,16 @@
           
           
           
+          
+          
           <li class="nav-item ">
               <a class="nav-link" href="/background/">
                 background
                 
               </a>
           </li>
+          
+          
           
           
           
@@ -183,6 +258,8 @@
                 
               </a>
           </li>
+          
+          
           
           
           
@@ -237,13 +314,23 @@
           
           
           
-            <div class="toggle-container">
+          
+          <li class="toggle-container lj-nav-controls">
+            
               <button id="light-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
                   <i class="fas fa-moon" aria-hidden="true"></i>
                   <i class="fas fa-sun" aria-hidden="true"></i>
               </button>
-            </div>
-          
+            
+            
+              <span class="lj-language" role="group" aria-label="Interface language">
+                
+                  <span aria-current="page" lang="en">EN</span>
+                  <a href="/fr/antiquities/weiss-22/" data-language-switch="fr" hreflang="fr" aria-label="View this page in French"><span lang="fr">FR</span></a>
+                
+              </span>
+            
+          </li>
         </ul>
       </div>
     </div>
@@ -263,11 +350,14 @@
     <p class="weiss-subtitle"><cite>Latin Antiquities</cite> · Proem and Books I–XII</p>
     <p class="weiss-shelfmark"><a href="/manuscripts/#LJ-BMQE">Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 22 Weiss.</a></p>
   </header>
+    
   <nav class="weiss-controls" aria-label="Manuscript navigation and display" hidden>
     <div class="weiss-pages">
       <a class="weiss-step" id="weiss-previous" rel="prev" aria-label="Previous folio">←</a>
       <label for="weiss-folio">Folio</label>
-      <select id="weiss-folio"></select>
+      <select id="weiss-folio">
+        
+      </select>
       <a class="weiss-step" id="weiss-next" rel="next" aria-label="Next folio">→</a>
     </div>
     <div class="weiss-register">
@@ -288,22 +378,31 @@
       <label><input id="weiss-show-line-numbers" type="checkbox" autocomplete="off"> Line numbers</label>
       <label><input id="weiss-show-folio-numbers" type="checkbox" autocomplete="off"> Folio numbers</label>
     </fieldset>
+    
   </nav>
+  
+  
   <p class="weiss-status" id="weiss-status" role="status">Loading the folio index…</p>
+  
   <div id="weiss-sheet" class="weiss-sheet" hidden>
     <article class="weiss-transcript pane" aria-labelledby="weiss-latin-heading">
+      
       <header class="weiss-folio-header">
         <h2 id="weiss-latin-heading">Latin <span class="sr-only" id="weiss-folio-heading" tabindex="-1"></span>
 </h2>
         <a id="weiss-image" target="_blank" rel="noopener" hidden>View manuscript image <span aria-hidden="true">↗</span></a>
       </header>
+      
       <div id="weiss-lines" class="weiss-lines" lang="la"></div>
     </article>
     <aside id="weiss-apparatus" class="weiss-apparatus" aria-labelledby="weiss-apparatus-heading">
+      
       <h2 id="weiss-apparatus-heading">Manuscript annotations</h2>
+      
       <div id="weiss-notes"></div>
     </aside>
   </div>
+  
   <details class="weiss-key">
     <summary>Transcription signs</summary>
     <dl>
@@ -322,8 +421,10 @@
     </dl>
   </details>
   <noscript><p>Enable JavaScript to select and read folios.</p></noscript>
+
 </main>
-<script src="/assets/js/weiss22Reader.js?v=20261203-reading-punctuation-label" defer></script>
+<script src="/assets/js/weiss22Reader.js?v=20261203-weiss22-bilingual" defer></script>
+
 
       <section class="lj-support" aria-labelledby="lj-support-heading">
   <h2 id="lj-support-heading" class="lj-support__heading">Institutional affiliation and research support</h2>
@@ -408,17 +509,16 @@
 <script defer src="/assets/js/mansory.js" type="text/javascript"></script>
 
 
-  
-<!-- CETEIcean and TEI display JS -->
+  <!-- CETEIcean and TEI display JS -->
 <script src="/assets/js/CETEI.js"></script>
 
 
 
-<script src="/assets/js/annotationEditorialEnglish.js?v=1796261176"></script>
-<script src="/assets/js/annotationEditorialUpdates.js?v=1796261176"></script>
-<script src="/assets/js/manuscriptAnnotations.js?v=1796261176"></script>
+<script src="/assets/js/annotationEditorialEnglish.js?v=1796388961"></script>
+<script src="/assets/js/annotationEditorialUpdates.js?v=1796388961"></script>
+<script src="/assets/js/manuscriptAnnotations.js?v=1796388961"></script>
 
-<script src="/assets/js/renderTei.js?v=20261110-antiquities-lacunae"></script>
+<script src="/assets/js/renderTei.js?v=20261110-antiquities-lacunae-bilingual-editorial"></script>
 
 
 
