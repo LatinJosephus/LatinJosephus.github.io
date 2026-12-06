@@ -315,7 +315,7 @@
               
               
               
-                <a class="dropdown-item" href="/vita/" aria-current="page">Vita</a>
+                <a class="dropdown-item" href="/vita/" aria-current="page">vita</a>
               
               
               </div>
@@ -352,34 +352,56 @@
     <!-- Content -->
 
     <div class="container less-margin">
-      <div class="post">
-
-  <header class="post-header">
-    <h1 class="post-title">Josephus’s Vita</h1>
-    <p class="post-description">Tilmann and Gelenius translated the Vita into Latin during the Renaissance, after the Middle Ages. Both translations first appeared in print in 1548.</p>
-  </header>
-
-  <article>
-    <link rel="stylesheet" href="/assets/css/vita-reader.css">
+      
+<link rel="stylesheet" href="/assets/css/vita-reader.css?v=6">
 <div class="vita-reader" data-vita-reader data-source="/assets/data/vita/reading.json?v=5">
   <script type="application/json" data-vita-labels>{"navigation":"Reading mode","sections":"Read by Niese section","pages":"Latin by printed page","previous":"Previous","next":"Next","section":"Niese section","print_breaks":"Show printed word breaks","show_greek":"Show Greek","latin_page_coverage":"Both Latin translations are complete by printed page. The page numbers link to the scans.","latin_section_coverage":"All 430 Niese sections are available in Greek, Whiston’s English, and both Latin translations. The Latin passages follow the divisions of Niese’s Greek.","alignment_notes":{"seventy_envoys":"Gelenius includes the sending of the seventy men in §56.","walls_funding":"Gelenius mentions the funds set aside for building the walls in §142.","messenger_return":"Gelenius omits the messenger’s opening remark about his hurry to return.","villages_acclamation":"Gelenius condenses this section to the people’s insistence on keeping Josephus as commander.","delegation_silence":"Gelenius passes directly to the crowd’s anger, omitting the delegation’s silence.","john_gischala":"Gelenius mentions that John was at Gischala in §317.","crispus_escape":"The Latin passes from the instruction to flee in §388 to the rescue of Tiberias. The Greek opens this section with Crispus’s escape."},"loading":"Loading the Vita…","unavailable":"The texts could not be loaded. Reload the page to try again.","javascript":"Enable JavaScript to use the reader.","printed_page":"Printed page","pdf_page":"PDF page","scans":"Scan","notes":"Reading notes","greek":"Greek","english":"English","latin":"Latin","whiston_chapter":"Whiston chapter","sources":"Sources and transcription","tilmann":"Godefroy Tilmann, Paris, Michel Fezandat, 1548, pp. 1–160. Bayerische Staatsbibliothek, A.gr.b. 1990.","gelenius":"Sigismund Gelenius, Basel, Hieronymus Froben and Nicolaus Episcopius, 1548, pp. 549–577. National Library of Scotland copy digitized by Google.","scan_link":"Digitized copy","niese":"Benedikt Niese, Flavii Iosephi Opera, vol. 4 (Berlin, 1890). Greek text from the Perseus Digital Library, presented by Niese section.","niese_source":"Perseus digital edition","whiston":"William Whiston’s English translation first appeared in 1737. The text and Niese divisions follow Lexundria, with Whiston’s chapter numbers given separately.","preparation":"The Latin transcriptions follow the main text of each 1548 edition, with common abbreviations expanded. Words divided at a page break are joined in the reading view and shown where they begin. Select “Show printed word breaks” to see their division in the source."}</script>
-  <div data-vita-controls hidden>
-    <div class="vita-toolbar" role="group" aria-label="Reading mode">
-      <button type="button" data-vita-mode="sections" aria-pressed="true">Read by Niese section</button>
-      <button type="button" data-vita-mode="pages" aria-pressed="false">Latin by printed page</button>
+  <div class="accordion card" id="display-settings">
+    <h1 class="accordion-header" id="display-settings-header">
+      <button class="accordion-button collapsed" type="button" data-vita-settings
+              aria-expanded="false" aria-controls="collapse-settings" disabled>
+        <span class="inline">
+          <span class="vita-title">Josephus’s Vita</span>
+          <span class="label vita-location" data-vita-location></span>
+        </span>
+        <svg class="vita-settings-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </h1>
+    <div id="collapse-settings" aria-labelledby="display-settings-header" data-vita-controls hidden>
+      <div class="accordion-body">
+        <div class="accordion-row vita-toolbar" role="group" aria-label="Reading mode">
+          <button type="button" data-vita-mode="sections" aria-pressed="true">Read by Niese section</button>
+          <button type="button" data-vita-mode="pages" aria-pressed="false">Latin by printed page</button>
+        </div>
+        <div class="accordion-row vita-toolbar" data-vita-section-controls>
+          <label for="vita-niese">Niese section</label>
+          <select id="vita-niese"></select>
+          <label for="vita-show-greek"><input type="checkbox" id="vita-show-greek" checked> Show Greek</label>
+        </div>
+        <label class="vita-break-option" data-vita-page-controls hidden><input type="checkbox" id="vita-word-breaks"> Show printed word breaks</label>
+      </div>
     </div>
-    <div class="vita-toolbar" data-vita-section-controls>
-      <button type="button" data-vita-section-step="-1" aria-label="Previous · Niese section">Previous</button>
-      <label for="vita-niese">Niese section</label>
-      <select id="vita-niese"></select>
-      <button type="button" data-vita-section-step="1" aria-label="Next · Niese section">Next</button>
-      <label class="vita-greek-option" for="vita-show-greek"><input type="checkbox" id="vita-show-greek" checked> Show Greek</label>
-    </div>
-    <label class="vita-break-option" data-vita-page-controls hidden><input type="checkbox" id="vita-word-breaks"> Show printed word breaks</label>
   </div>
+  <p class="vita-edition-notice">Tilmann and Gelenius translated the Vita into Latin during the Renaissance, after the Middle Ages. Both translations first appeared in print in <strong>1548</strong>.</p>
   <p class="vita-status" data-vita-status role="status">Loading the Vita…</p>
-  <div class="vita-editions" data-vita-reference-editions hidden></div>
-  <div class="vita-editions" data-vita-latin-editions hidden></div>
+  <div id="reader-frame" class="reader-frame" data-vita-frame hidden>
+    <div class="reader-edge reader-edge-previous">
+      <button class="reader-step" type="button" data-vita-section-step="-1"
+              aria-label="Previous · Niese section" aria-controls="pane-container" disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+    </div>
+    <div id="pane-container" class="vita-panes">
+      <div class="vita-editions" data-vita-latin-editions hidden></div>
+      <div class="vita-editions" data-vita-reference-editions hidden></div>
+    </div>
+    <div class="reader-edge reader-edge-next">
+      <button class="reader-step" type="button" data-vita-section-step="1"
+              aria-label="Next · Niese section" aria-controls="pane-container" disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
   <noscript>
 <style>[data-vita-status] { display: none; }</style>
 <p>Enable JavaScript to use the reader.</p>
@@ -396,12 +418,7 @@
     <p>The Latin transcriptions follow the main text of each 1548 edition, with common abbreviations expanded. Words divided at a page break are joined in the reading view and shown where they begin. Select “Show printed word breaks” to see their division in the source.</p>
   </details>
 </div>
-<script src="/assets/js/vitaReader.js?v=5" defer></script>
-
-
-  </article>
-
-</div>
+<script src="/assets/js/vitaReader.js?v=6" defer></script>
 
     </div>
 
